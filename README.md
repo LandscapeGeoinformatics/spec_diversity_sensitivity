@@ -13,7 +13,7 @@ stands, and produce the analyses and figures of the article.
 | `Python_notebooks/02_mean_spectral_diversity_analysis.ipynb` | Mean spectral H′ of all maps and run-to-run variation (Figure 3) |
 | `Python_notebooks/03_validation_analysis.ipynb` | Correlation between spectral and inventory-based H′ of the validation stands (Figure 4) |
 | `Python_notebooks/figure_style.py` | Figure style used by notebooks 02 and 03 |
-| `requirements.txt`, `install_R_packages.R` | Python and R packages (R 4.6.1, biodivMapR 2.4.0) |
+| `requirements.txt`, `environment.yml`, `install_R_packages.R` | Python and R packages (R 4.6.1, biodivMapR 2.4.0) |
 
 ## Usage
 
@@ -23,7 +23,8 @@ Rscript install_R_packages.R
 Rscript -e "IRkernel::installspec()"
 ```
 
-Then start `jupyter lab` in this folder and run the notebooks.
+With conda/micromamba, create the Python environment with `micromamba env create -f environment.yml` instead of
+the first command. Then start `jupyter lab` in this folder and run the notebooks.
 
 The input and output data are available on Zenodo: [data DOI]. Extract the zip files directly into this folder;
 no paths need to be changed.

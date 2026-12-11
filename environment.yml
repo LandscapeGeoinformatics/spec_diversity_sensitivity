@@ -1,0 +1,12 @@
+# Python environment for the notebooks with conda/micromamba:
+#   micromamba env create -f environment.yml
+#   micromamba activate spec_diversity_sensitivity
+# The package versions are taken from requirements.txt.
+name: spec_diversity_sensitivity
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - -r requirements.txt
