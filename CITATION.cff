@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite it as below."
-title: "Code supplement: Forty-two answers to one question: how calculation parameters can shape spectral α-diversity maps"
+title: "Code supplement: Forty-two answers to one question: how reliably does spectral diversity reflect tree species diversity?"
 type: software
 version: 1.0.0
 license: MIT
