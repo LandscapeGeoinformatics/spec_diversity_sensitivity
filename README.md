@@ -1,4 +1,4 @@
-# Code supplement: Forty-two answers to one question: how calculation parameters can shape spectral α-diversity maps
+# Code supplement: Forty-two answers to one question: how reliably does spectral diversity reflect tree species diversity?
 
 This repository contains the R and Python notebooks used to calculate spectral α-diversity (Shannon H′) maps
 from Sentinel-2 composites with biodivMapR, derive inventory-based tree species diversity for the validation
