@@ -26,8 +26,7 @@ Rscript -e "IRkernel::installspec()"
 With conda/micromamba, create the Python environment with `micromamba env create -f environment.yml` instead of
 the first command. Then start `jupyter lab` in this folder and run the notebooks.
 
-The input and output data are available on Zenodo: [data DOI]. Extract the zip files directly into this folder;
-no paths need to be changed.
+The input and output data are available on Zenodo: [data DOI]. Extract the zip files directly into this folder.
 
 | Zip file | Needed for |
 |---|---|
